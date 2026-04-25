@@ -1,0 +1,7 @@
+torch
+unsloth
+cuda-python
+cuda-toolkit
+datasets
+trl
+transformers
